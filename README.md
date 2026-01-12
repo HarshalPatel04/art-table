@@ -1,73 +1,92 @@
-# React + TypeScript + Vite
+🎨 Artworks Data Table (React + TypeScript + PrimeReact)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully responsive, high-performance artworks table built with React, TypeScript, and PrimeReact. This project demonstrates custom row selection, bulk selection across pages, server-side pagination, and a clean enterprise-style UI.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✅ Server-side pagination (Art Institute of Chicago API)
 
-## React Compiler
+✅ Custom checkbox selection (no PrimeReact checkbox)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Select all rows on current page
 
-## Expanding the ESLint configuration
+✅ Bulk select rows across all pages
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+✅ Accurate selected rows counter
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+✅ Custom selection dropdown (bulk select)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+✅ Custom paginator (not PrimeReact)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+✅ Null-safe fields (shows N/A)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+✅ Responsive, full-width layout
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+✅ Clean, modern UI
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🧠 Key Highlights
+
+Selection system built from scratch
+Works correctly across multiple pages
+Supports manual row selection + bulk selection
+PrimeReact is used only for DataTable layout
+Fully written in TypeScript
+🛠 Tech Stack
+
+React
+TypeScript
+PrimeReact (DataTable only)
+CSS3
+📦 Installation & Setup
+
+Clone the repository:
+git clone https://github.com/HarshalPatel04/art-table.git
+
+cd art-table
+
+Install dependencies:
+npm install
+
+Run the project:
+npm run dev
+
+or (if using CRA):
+npm start
+
+📸 UI Preview
+
+Custom header checkbox with dropdown
+Bulk row selection modal
+Selected rows counter
+Custom paginator
+Full-width responsive table
+📂 Project Structure
+
+src/
+
+├── App.tsx
+
+├── index.css
+
+└── main.tsx
+
+🧪 Implemented Concepts
+
+React Hooks (useState, useEffect, useRef)
+Controlled components
+Custom pagination logic
+Cross-page selection tracking
+UI state synchronization
+Type-safe API handling
+
+👤 Author
+
+Harshal Patel
+
+Final Year Computer Engineering Student
+
+Frontend Developer | React | TypeScript
+
+📜 License
+
+This project is for educational and assessment purposes.
